@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plastic Manufacturing for Specialty & Low-Speed Vehicles | AdvancTEK</title>
+    <title>Plastic Manufacturing for Specialty &amp; Low-Speed Vehicles | AdvancTEK</title>
     <meta name="description" content="AdvancTEK delivers plastic manufacturing for specialty vehicles including golf carts, RVs, NEVs, and off-highway vehicles. Injection molding, thermoforming, RIM, and compression molding from a single certified source.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,9 +77,7 @@
             line-height: 1;
         }
 
-        .logo-mark span {
-            color: var(--orange);
-        }
+        .logo-mark span { color: var(--orange); }
 
         .logo-sub {
             font-size: 9px;
@@ -271,10 +269,9 @@
         }
 
         .intro-text p:last-child { margin-bottom: 0; }
-
         .intro-text strong { color: var(--text-dark); }
 
-        /* ===================== INLINE FORM (replaces image) ===================== */
+        /* ===================== INLINE FORM ===================== */
         .inline-form-wrapper {
             background: var(--light-gray);
             border: 1px solid var(--mid-gray);
@@ -304,9 +301,7 @@
             margin-bottom: 14px;
         }
 
-        .form-row--full {
-            grid-template-columns: 1fr;
-        }
+        .form-row--full { grid-template-columns: 1fr; }
 
         .form-field label {
             display: block;
@@ -339,14 +334,10 @@
 
         .form-field input:focus,
         .form-field select:focus,
-        .form-field textarea:focus {
-            border-color: var(--navy);
-        }
+        .form-field textarea:focus { border-color: var(--navy); }
 
         .form-field input::placeholder,
-        .form-field textarea::placeholder {
-            color: #aaa;
-        }
+        .form-field textarea::placeholder { color: #aaa; }
 
         .form-field select {
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23555' d='M1.4 0L6 4.6 10.6 0 12 1.4 6 7.4 0 1.4z'/%3E%3C/svg%3E");
@@ -361,9 +352,7 @@
             min-height: 80px;
         }
 
-        .form-submit {
-            margin-top: 20px;
-        }
+        .form-submit { margin-top: 20px; }
 
         .form-submit button {
             display: block;
@@ -393,12 +382,7 @@
             line-height: 1.5;
         }
 
-        /* ===================== APPLICATIONS SECTION ===================== */
-        .applications {
-            padding: 80px 0;
-            background: var(--light-gray);
-        }
-
+        /* ===================== SECTION SHARED ===================== */
         .section-header {
             text-align: center;
             margin-bottom: 56px;
@@ -420,6 +404,12 @@
             margin: 0 auto;
         }
 
+        /* ===================== APPLICATIONS ===================== */
+        .applications {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
         .app-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -437,9 +427,7 @@
         .app-card::before {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
+            top: 0; left: 0; right: 0;
             height: 3px;
             background: var(--orange);
             transform: scaleX(0);
@@ -490,7 +478,66 @@
             line-height: 1.7;
         }
 
-        /* ===================== PROCESSES SECTION ===================== */
+        /* ===================== WEIGHT SECTION ===================== */
+        .weight-section {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .weight-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .weight-content h2 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 34px;
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 24px;
+        }
+
+        .weight-content p {
+            color: var(--text-medium);
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .weight-content strong { color: var(--text-dark); }
+
+        .weight-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 8px;
+        }
+
+        .weight-stat {
+            background: var(--light-gray);
+            border-left: 3px solid var(--orange);
+            padding: 24px;
+        }
+
+        .weight-stat .stat-number {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 32px;
+            color: var(--navy);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .weight-stat .stat-label {
+            font-size: 13px;
+            color: var(--text-medium);
+            line-height: 1.5;
+        }
+
+        /* ===================== PROCESSES ===================== */
         .processes {
             padding: 80px 0;
             background: var(--navy);
@@ -512,7 +559,7 @@
 
         .process-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 24px;
             position: relative;
             z-index: 1;
@@ -521,7 +568,7 @@
         .process-card {
             background: rgba(255,255,255,0.04);
             border: 1px solid rgba(255,255,255,0.08);
-            padding: 36px 24px 32px;
+            padding: 36px 28px 32px;
             transition: background 0.3s, border-color 0.3s;
         }
 
@@ -553,19 +600,65 @@
         .process-card h3 {
             font-family: 'Roboto Condensed', sans-serif;
             font-weight: 700;
-            font-size: 18px;
+            font-size: 20px;
             color: var(--white);
             margin-bottom: 14px;
             line-height: 1.3;
         }
 
         .process-card p {
-            color: rgba(255,255,255,0.6);
-            font-size: 14px;
+            color: rgba(255,255,255,0.65);
+            font-size: 14.5px;
             line-height: 1.75;
         }
 
-        /* ===================== WHY ADVANCTEK SECTION ===================== */
+        /* ===================== CUSTOM MOLDER ===================== */
+        .custom-molder {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
+        .custom-molder-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 32px;
+        }
+
+        .cm-card {
+            background: var(--white);
+            padding: 36px 28px 32px;
+            border: 1px solid #e8e8e8;
+        }
+
+        .cm-card h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 19px;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+
+        .cm-card p {
+            color: var(--text-medium);
+            font-size: 14.5px;
+            line-height: 1.7;
+        }
+
+        .cm-number {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            background: var(--orange);
+            color: var(--white);
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            text-align: center;
+            line-height: 36px;
+            margin-bottom: 16px;
+        }
+
+        /* ===================== WHY ADVANCTEK ===================== */
         .why-advanctek {
             padding: 80px 0;
             background: var(--white);
@@ -624,7 +717,66 @@
             margin: 0 auto;
         }
 
-        /* ===================== FAQ SECTION ===================== */
+        /* ===================== UV SECTION ===================== */
+        .uv-section {
+            padding: 80px 0;
+            background: var(--navy);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .uv-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 30% 40%, rgba(227, 61, 36, 0.06) 0%, transparent 50%);
+        }
+
+        .uv-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .uv-content h2 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 34px;
+            color: var(--white);
+            margin-bottom: 24px;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .uv-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .uv-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 32px 24px;
+        }
+
+        .uv-card h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .uv-card p {
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+            line-height: 1.75;
+        }
+
+        /* ===================== FAQ ===================== */
         .faq {
             padding: 80px 0;
             background: var(--light-gray);
@@ -673,9 +825,7 @@
             transition: transform 0.3s;
         }
 
-        .faq-item.active .faq-question::after {
-            content: '\2212';
-        }
+        .faq-item.active .faq-question::after { content: '\2212'; }
 
         .faq-answer {
             max-height: 0;
@@ -690,11 +840,9 @@
             line-height: 1.8;
         }
 
-        .faq-item.active .faq-answer {
-            max-height: 300px;
-        }
+        .faq-item.active .faq-answer { max-height: 500px; }
 
-        /* ===================== CTA SECTION ===================== */
+        /* ===================== CTA ===================== */
         .cta-section {
             padding: 80px 0;
             background: var(--navy);
@@ -791,10 +939,7 @@
             margin-bottom: 20px;
         }
 
-        .footer-col ul {
-            list-style: none;
-        }
-
+        .footer-col ul { list-style: none; }
         .footer-col ul li { margin-bottom: 10px; }
 
         .footer-col ul a {
@@ -834,10 +979,13 @@
             .hero-image-float { display: none; }
             .intro-grid { grid-template-columns: 1fr; gap: 40px; }
             .app-grid { grid-template-columns: repeat(2, 1fr); }
-            .process-grid { grid-template-columns: repeat(2, 1fr); }
+            .process-grid { grid-template-columns: 1fr; }
             .why-grid { grid-template-columns: 1fr; }
             .why-item--full { max-width: 100%; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
+            .weight-grid { grid-template-columns: 1fr; }
+            .custom-molder-grid { grid-template-columns: repeat(2, 1fr); }
+            .uv-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 768px) {
@@ -849,14 +997,20 @@
             .intro { padding: 56px 0; }
             .intro-text h2 { font-size: 28px; }
             .section-header h2 { font-size: 28px; }
+            .weight-content h2 { font-size: 28px; }
             .app-grid { grid-template-columns: 1fr; }
             .process-grid { grid-template-columns: 1fr; }
             .form-row { grid-template-columns: 1fr; }
+            .weight-stats { grid-template-columns: 1fr; }
+            .custom-molder-grid { grid-template-columns: 1fr; }
             .applications,
             .processes,
             .why-advanctek,
             .faq,
-            .cta-section { padding: 56px 0; }
+            .cta-section,
+            .weight-section,
+            .custom-molder,
+            .uv-section { padding: 56px 0; }
             .cta-section h2 { font-size: 30px; }
             .footer-grid { grid-template-columns: 1fr; gap: 32px; }
             .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
@@ -906,9 +1060,9 @@
         <div class="container hero-content">
             <span class="hero-label">Specializations</span>
             <h1>Plastic Manufacturing for Specialty &amp; Low&#8209;Speed&nbsp;Vehicles</h1>
-            <p>AdvancTEK engineers and manufactures durable, lightweight plastic components for the specialty vehicle market — from golf carts and RVs to neighborhood electric vehicles and off&#8209;highway vehicles — backed by 35+ years of certified manufacturing expertise.</p>
+            <p>AdvancTEK engineers and manufactures durable, lightweight plastic components for the specialty vehicle market &mdash; from golf carts and RVs to neighborhood electric vehicles and off&#8209;highway vehicles. There&rsquo;s really not a plastic part on a low-speed vehicle that we can&rsquo;t make. We&rsquo;ve got the ability to make all of them, and if someone&rsquo;s got a design, we&rsquo;ve got the design capability to help them figure out how to make it.</p>
         </div>
-        <div class="hero-image-float">Hero Image — Specialty Vehicles</div>
+        <div class="hero-image-float">Hero Image &mdash; Specialty Vehicles</div>
         <div class="hero-angle">
             <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
                 <polygon fill="#ffffff" points="0,80 1440,80 1440,0"/>
@@ -922,9 +1076,10 @@
             <div class="intro-grid">
                 <div class="intro-text">
                     <h2>Custom Plastic Solutions for the Growing Specialty Vehicle Market</h2>
-                    <p>The specialty vehicle segment is accelerating. Electric golf carts, neighborhood electric vehicles (NEVs), recreational vehicles, and purpose-built utility platforms are driving demand for plastic components that are lighter, more durable, and more cost-effective than traditional materials.</p>
-                    <p>AdvancTEK delivers <strong>plastic molded products for low speed vehicles</strong> and <strong>off-highway vehicles</strong> that meet the distinct demands of this market — UV stability for outdoor exposure, impact resistance for rugged duty cycles, thermal performance for enclosed cabins, and weight reduction that extends range on electric platforms.</p>
-                    <p>With <strong>IATF 16949</strong> and <strong>ISO 14001</strong> certified facilities across the United States and Mexico, AdvancTEK brings automotive-grade quality systems to every specialty vehicle program — whether you need 500 RIM enclosures or 500,000 injection molded brackets.</p>
+                    <p>The specialty vehicle segment is accelerating &mdash; and the numbers back it up. In 2022, the low speed vehicle market was a $16 billion market, and projections have it going to $30 billion. More and more planned communities, beach communities, resort communities, and retirement communities are inviting these vehicles in and giving them space. People are using them instead of taking their suburban to the grocery store &mdash; they&rsquo;re more efficient to operate, have lower depreciation, and put miles on a $15,000 low-speed vehicle instead of a $100,000 truck.</p>
+                    <p>As the market grows, so does the challenge of sourcing quality components. A lot of the newer low speed vehicle companies are buying kits that come over in a box from overseas. They come to their shop, put it together, make it pretty, maybe put their own logo or label on it, and roll it out the door. But if somebody&rsquo;s got a cracking problem, there&rsquo;s really no traceability &mdash; you can&rsquo;t go back and find out what lot of parts that was, whether it was a material problem, a process problem, or a problem in the field.</p>
+                    <p>As these companies are growing and onshoring, AdvancTEK is positioned to assist them and make them more successful by delivering <strong>plastic molded products for low speed vehicles</strong> and <strong>off-highway vehicles</strong> that meet the distinct demands of this market &mdash; UV stability for outdoor exposure, impact resistance for rugged duty cycles, thermal performance for enclosed cabins, and weight reduction that extends range on electric platforms.</p>
+                    <p>With <strong>IATF 16949</strong> and <strong>ISO 14001</strong> certified facilities across the United States and Mexico, AdvancTEK brings automotive-grade quality systems to every specialty vehicle program &mdash; whether you need 500 RIM enclosures or 500,000 injection molded brackets.</p>
                 </div>
 
                 <!-- INLINE QUOTE FORM -->
@@ -967,14 +1122,14 @@
                                     <option value="thermoforming">Thermoforming</option>
                                     <option value="rim">Reaction Injection Molding (RIM)</option>
                                     <option value="compression-molding">Compression Molding</option>
-                                    <option value="not-sure">Not Sure — Need Guidance</option>
+                                    <option value="not-sure">Not Sure &mdash; Need Guidance</option>
                                 </select>
                             </div>
                         </div>
                         <div class="form-row form-row--full">
                             <div class="form-field">
                                 <label for="message">How Can We Help? <span class="required">*</span></label>
-                                <textarea id="message" name="message" placeholder="Tell us about your project — part type, estimated volume, material requirements, timeline..." required></textarea>
+                                <textarea id="message" name="message" placeholder="Tell us about your project &mdash; part type, estimated volume, material requirements, timeline..." required></textarea>
                             </div>
                         </div>
                         <div class="form-submit">
@@ -1003,7 +1158,7 @@
                         <svg viewBox="0 0 24 24"><circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M3 18h1.5M9.5 18h5M19.5 18H21"/><path d="M5 18V12l3-5h6l2 3h3v8"/><path d="M8 7h4"/></svg>
                     </div>
                     <h3>Golf Carts &amp; NEVs</h3>
-                    <p>Body panels, dashboards, fenders, roof assemblies, and storage compartments engineered for continuous UV exposure and all-weather durability on the course, the campus, and the road.</p>
+                    <p>Body panels, dashboards, fenders, roof assemblies, and storage compartments engineered for continuous UV exposure and all-weather durability. Years ago, every golf cart pretty much had the same black dash that went all the way across. Now more and more they&rsquo;ve got stereo systems, electronics, GPS built in &mdash; they want it to look more like a higher-end car than what you&rsquo;d consider a golf cart. AdvancTEK has the experience to engineer these components for the fit, finish, and perceived quality today&rsquo;s buyers expect.</p>
                 </div>
 
                 <!-- Recreational Vehicles -->
@@ -1021,7 +1176,7 @@
                         <svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6"/><path d="M3 17V10l4-5h8l3 4h3v8"/><line x1="7" y1="5" x2="7" y2="10"/><line x1="4" y1="10" x2="18" y2="10"/></svg>
                     </div>
                     <h3>Off-Highway &amp; Utility Vehicles</h3>
-                    <p>Rugged fenders, hoods, bed liners, cargo enclosures, and protective covers built to withstand the extreme vibration, debris impact, and temperature swings off-highway vehicles encounter daily.</p>
+                    <p>Rugged fenders, hoods, bed liners, cargo enclosures, and protective covers built to withstand extreme vibration, debris impact, and temperature swings. The power sports and off-highway market is different from low-speed vehicles &mdash; these parts are expected to go into the woods and through the brush, so durability and impact resistance take priority over cosmetic finish.</p>
                 </div>
 
                 <!-- Neighborhood Electric Vehicles -->
@@ -1030,7 +1185,7 @@
                         <svg viewBox="0 0 24 24"><rect x="3" y="8" width="16" height="8" rx="2"/><circle cx="7" cy="18" r="2"/><circle cx="15" cy="18" r="2"/><path d="M9 18h4"/><path d="M19 12h2"/><path d="M12 4v3"/><path d="M10 5l2 2 2-2"/></svg>
                     </div>
                     <h3>Neighborhood Electric Vehicles</h3>
-                    <p>Lightweight body panels, charging port housings, instrument clusters, and aerodynamic fairings for street-legal low-speed electric vehicles where every gram impacts range.</p>
+                    <p>Lightweight body panels, charging port housings, instrument clusters, and aerodynamic fairings for street-legal low-speed electric vehicles where every gram impacts range. The federal loaded maximum for a low speed vehicle is 3,000 pounds &mdash; and that&rsquo;s not curb weight, that&rsquo;s the weight with everybody sitting in it. So weight savings in every plastic component directly extends usable payload for passengers and cargo.</p>
                 </div>
 
                 <!-- Specialty & Custom Builds -->
@@ -1039,7 +1194,7 @@
                         <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
                     </div>
                     <h3>Specialty &amp; Custom Builds</h3>
-                    <p>Low-volume and one-off production for specialty conversions, mobile medical units, campus transport vehicles, and industrial utility carts requiring custom plastic solutions.</p>
+                    <p>Low-volume and one-off production for specialty conversions, mobile medical units, campus transport vehicles, and industrial utility carts. There are businesses that have cropped up converting golf carts to street-legal low-speed vehicles &mdash; adding DOT windshields, turn signals, horns, speedometers, and all the features it takes to get them tagged and licensed. Every state&rsquo;s got different rules. AdvancTEK supports both high-volume OEM programs and these emerging conversion markets with custom plastic solutions.</p>
                 </div>
 
                 <!-- Trailers & Towable Units -->
@@ -1048,9 +1203,42 @@
                         <svg viewBox="0 0 24 24"><rect x="6" y="6" width="14" height="10" rx="1"/><circle cx="10" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M6 11H2"/><line x1="12" y1="18" x2="14" y2="18"/></svg>
                     </div>
                     <h3>Trailers &amp; Towable Units</h3>
-                    <p>Wall panels, interior linings, exterior cladding, and structural components for enclosed cargo trailers and towable recreational units — replacing wood and metal with lighter, corrosion-free plastics.</p>
+                    <p>Wall panels, interior linings, exterior cladding, and structural components for enclosed cargo trailers and towable recreational units &mdash; replacing wood and metal with lighter, corrosion-free plastics.</p>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WEIGHT ENGINEERING ==================== -->
+    <section class="weight-section">
+        <div class="container">
+            <div class="weight-grid">
+                <div class="weight-content">
+                    <h2>Why Weight Engineering Matters for Low&#8209;Speed Vehicles</h2>
+                    <p>Weight is one of the most critical design factors in the specialty vehicle market, and it goes far beyond fuel efficiency or range.</p>
+                    <p>The federal loaded max on a low speed vehicle is 3,000 pounds. That&rsquo;s not a curb weight &mdash; that is the weight with everybody sitting in it. If you&rsquo;ve got four seats and four 200-pound passengers, you just took a car and could put it over the limit. Add luggage or a cooler and you&rsquo;re over. So every pound we can take out of the vehicle&rsquo;s plastic components directly extends the usable payload.</p>
+                    <p>The shift from lead-acid to lithium batteries has made weight engineering even more critical. Years ago, all of the canopies and roofs were roto-molded and bracketed &mdash; they were heavy and expensive. But it was never an issue when you had six or eight big lead-acid batteries underneath, because you had this huge amount of weight at the bottom. The tipping point was way higher. When the industry moved to lithium batteries, you got rid of almost all of that weight at the bottom, so your center of gravity came up. Getting rid of weight at the top became an important component.</p>
+                    <p>AdvancTEK has been at the forefront of this transition, helping manufacturers replace heavy roto-molded canopies with thermoformed alternatives &mdash; saving significant weight and cost while maintaining structural integrity. Whether it&rsquo;s using structural foam, specific materials with lower specific gravities like TPOs, polypropylene, or HDPEs, unfilled materials &mdash; we find ways to make them still structurally strong but with way less weight, particularly on the upper side of the car. The goal is always to reduce weight without reducing the perceived quality to the customer.</p>
+                </div>
+                <div class="weight-stats">
+                    <div class="weight-stat">
+                        <div class="stat-number">3,000 lbs</div>
+                        <div class="stat-label">Federal loaded maximum for low-speed vehicles &mdash; including passengers and cargo</div>
+                    </div>
+                    <div class="weight-stat">
+                        <div class="stat-number">$16B &rarr; $30B</div>
+                        <div class="stat-label">Projected growth of the low speed vehicle market from 2022 valuations</div>
+                    </div>
+                    <div class="weight-stat">
+                        <div class="stat-number">65T&ndash;3,500T</div>
+                        <div class="stat-label">Range of injection molding press capacity across AdvancTEK facilities</div>
+                    </div>
+                    <div class="weight-stat">
+                        <div class="stat-number">6&prime;&times;8&prime;</div>
+                        <div class="stat-label">Maximum thermoforming capacity for large panels and enclosures</div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -1060,7 +1248,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>Four Proven Processes for Specialty Vehicle Components</h2>
-                <p>AdvancTEK applies the right plastic manufacturing process to every part — matching volume, geometry, material, and performance requirements to the optimal technology.</p>
+                <p>Each process has its cost and its benefit. AdvancTEK applies the right plastic manufacturing process to every part &mdash; matching volume, geometry, material, and performance requirements to the optimal technology.</p>
             </div>
             <div class="process-grid">
 
@@ -1070,7 +1258,7 @@
                         <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="18" rx="1"/><path d="M11 8h8a2 2 0 012 2v4a2 2 0 01-2 2h-8"/><line x1="15" y1="8" x2="15" y2="16"/></svg>
                     </div>
                     <h3>Injection Molding</h3>
-                    <p>High-volume production of precision plastic components across presses from 65T to 3,500T. Ideal for dashboards, console housings, clips, brackets, and interior trim on golf cart and NEV platforms.</p>
+                    <p>Injection molding tooling is absolutely the high end &mdash; the most expensive &mdash; but your part costs are lower because your cycles are faster. Your tooling, instead of maybe being good for 100,000 shots, could be good for a million shots or more. It&rsquo;s a bigger investment, so it&rsquo;s a cost-reward trade-off. If you&rsquo;re doing 50,000 parts a year, injection molding is going to pay for itself pretty quickly. AdvancTEK runs presses from 65T to 3,500T, producing dashboards, console housings, clips, brackets, and interior trim for golf cart and NEV platforms. If customers need molded-in color, we can do molded-in color. We can also look at sequential valve gating to fill thinner walls and reduce weight.</p>
                 </div>
 
                 <!-- Thermoforming -->
@@ -1079,7 +1267,7 @@
                         <svg viewBox="0 0 24 24"><path d="M4 14c0 4 3.5 6 8 6s8-2 8-6"/><path d="M4 14V6h16v8"/><line x1="4" y1="10" x2="20" y2="10"/><path d="M8 6V4"/><path d="M16 6V4"/></svg>
                     </div>
                     <h3>Thermoforming</h3>
-                    <p>Cost-effective forming of large panels and enclosures up to 6'×8'. The process behind <strong>recreational vehicle thermoforming</strong> — producing RV interior panels, roof sections, fender liners, and bed liners via vacuum, pressure, and twin-sheet forming.</p>
+                    <p>Thermoforming can be the lowest-cost tooling option, making it the right choice for many specialty vehicle programs. If parts are generally less than 5,000 per year, you can do it in thermoforming and you&rsquo;re probably better off. AdvancTEK thermoforms large panels and enclosures up to 6&prime;&times;8&prime; &mdash; the process behind recreational vehicle thermoforming, producing RV interior panels, roof sections, fender liners, and bed liners through vacuum, pressure, and twin-sheet forming.</p>
                 </div>
 
                 <!-- RIM -->
@@ -1088,7 +1276,7 @@
                         <svg viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><path d="M8 6h8l2 4v8a2 2 0 01-2 2H8a2 2 0 01-2-2v-8l2-4z"/><path d="M6 12h12"/></svg>
                     </div>
                     <h3>Reaction Injection Molding&nbsp;(RIM)</h3>
-                    <p>Lightweight polyurethane parts with superior acoustic and thermal insulation properties. Ideal for RV wall panels, golf cart body components, and specialty enclosures in volumes of 500 to 10,000 units annually.</p>
+                    <p>Reaction injection molding tooling is generally in the middle of injection molding and thermoforming. RIM suits itself better for lower volumes. You can do some real good weight reduction with foaming &mdash; very durable parts, very rigid. Ideal for RV wall panels, golf cart body components, and specialty enclosures in volumes of 500 to 10,000 units annually. We worked with one of the major OEMs to come up with a reaction injection molded, over-molded hip restraint &mdash; the part that holds you into the car &mdash; and kept the cost at a much lower level than you would have if you tried to do that with injection molding.</p>
                 </div>
 
                 <!-- Compression Molding -->
@@ -1100,6 +1288,33 @@
                     <p>Large-format structural components including headliners, acoustic panels, and load floors. Handles deep-draw geometries for roof assemblies and structural panels across the specialty vehicle range.</p>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CUSTOM MOLDER vs DISTRIBUTOR ==================== -->
+    <section class="custom-molder">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why a Custom Molder Beats a Parts Distributor</h2>
+                <p>Most plastic companies serving the low-speed vehicle space are distributors, not custom molders &mdash; and that distinction matters.</p>
+            </div>
+            <div class="custom-molder-grid">
+                <div class="cm-card">
+                    <div class="cm-number">1</div>
+                    <h3>Product Differentiation</h3>
+                    <p>With a distributor, you&rsquo;re just going to have the same part that everybody else has got. Anybody who wants to differentiate their product from another, a custom molder can help you do that. If you want an anniversary edition with a particular color or a different decoration &mdash; whether it&rsquo;s a pad print or some sort of logo or marking &mdash; a custom molder can do that, where a distributor says, &ldquo;Yeah, we have that in black.&rdquo;</p>
+                </div>
+                <div class="cm-card">
+                    <div class="cm-number">2</div>
+                    <h3>End-to-End Quality</h3>
+                    <p>A custom molder like AdvancTEK delivers everything from upfront design support to building the tooling, to qualifying the parts, to validating production processes &mdash; making sure you&rsquo;re getting a part that meets your specifications every time we ship it, versus a distributor who&rsquo;s probably buying it from somebody else down a whole chain of things.</p>
+                </div>
+                <div class="cm-card">
+                    <div class="cm-number">3</div>
+                    <h3>Full Traceability</h3>
+                    <p>If somebody&rsquo;s got a cracking problem, we can go back and find out what lot of parts that was run. Was it a material problem? Was it a process problem? Was it a problem in the field? For problem solving down the road, if you&rsquo;ve got issues or you want to make improvements in your product, you can do that so much more effectively with a custom molder than being strapped to a catalog.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -1116,7 +1331,7 @@
                     <div class="why-number">01</div>
                     <div>
                         <h3>Multi-Process Capability</h3>
-                        <p>One supplier for injection molding, thermoforming, RIM, and compression molding eliminates supply chain complexity and consolidates quality accountability.</p>
+                        <p>One supplier for injection molding, thermoforming, RIM, and compression molding eliminates supply chain complexity. We can help customers find ways to lower costs based on their volumes. If they&rsquo;ve got lower volumes, we can offer reaction injection molding. Middle volumes, we can look at thermoforming. If they&rsquo;re high volumes, injection molding may make the most sense. A body and cowl mold for a golf cart is about a million-dollar investment &mdash; so having a partner who can guide you to the right process for your volume is critical.</p>
                     </div>
                 </div>
 
@@ -1124,7 +1339,7 @@
                     <div class="why-number">02</div>
                     <div>
                         <h3>Large Part Expertise</h3>
-                        <p>Presses up to 3,500 tons and thermoforming capacity up to 6'×8' handle the oversized body panels, enclosures, and structural parts specialty vehicles demand.</p>
+                        <p>Presses up to 3,500 tons and thermoforming capacity up to 6&prime;&times;8&prime; handle the oversized body panels, enclosures, and structural parts specialty vehicles demand.</p>
                     </div>
                 </div>
 
@@ -1132,7 +1347,7 @@
                     <div class="why-number">03</div>
                     <div>
                         <h3>U.S. &amp; Mexico Manufacturing</h3>
-                        <p>Facilities in North Carolina, Virginia, and Saltillo, Mexico provide geographic flexibility, nearshoring advantages, and proximity to key OEM assembly plants.</p>
+                        <p>Facilities in North Carolina, Virginia, and Saltillo, Mexico provide geographic flexibility, nearshoring advantages, and proximity to key OEM assembly plants. As more companies are growing and onshoring, trying to get out of the overseas market and build their own parts domestically, AdvancTEK is positioned to help them make that transition.</p>
                     </div>
                 </div>
 
@@ -1140,7 +1355,7 @@
                     <div class="why-number">04</div>
                     <div>
                         <h3>Design Through Production</h3>
-                        <p>In-house engineering, mold flow simulation, rapid prototyping, and DFM analysis support your program from first concept through production launch.</p>
+                        <p>Our team works with OEM engineering departments and their value analysis, value engineering groups that are looking to get cost and weight out of a part. We can go in and say, here&rsquo;s where your design started, here&rsquo;s where we think you should progress to. In-house mold flow simulation, rapid prototyping, and DFM analysis support your program from first concept through production launch.</p>
                     </div>
                 </div>
 
@@ -1156,6 +1371,29 @@
         </div>
     </section>
 
+    <!-- ==================== UV & MATERIAL SECTION ==================== -->
+    <section class="uv-section">
+        <div class="container">
+            <div class="uv-content">
+                <h2>UV Exposure, Weather Durability &amp; Material Selection</h2>
+                <div class="uv-grid">
+                    <div class="uv-card">
+                        <h3>UV Protection</h3>
+                        <p>Parts that are directly in the sun &mdash; on the top, if it&rsquo;s a canopy, something that&rsquo;s going to eat that Florida sun every day &mdash; you need a much stronger UV package. Things that are shaded, you can get away with a little less. It&rsquo;s also different with light colors &mdash; light-colored parts are much more difficult in UV environments than a black nylon part.</p>
+                    </div>
+                    <div class="uv-card">
+                        <h3>Cold Weather Impact</h3>
+                        <p>You have to plan for somebody being out there when it&rsquo;s zero degrees outside, or when it&rsquo;s 110 or 120 degrees. You have to make sure the part can still take a bump from people getting in and out without cracking. Some plastics crack when it&rsquo;s cold, and some don&rsquo;t. In desert climates, parts can shift from over 115 degrees during the day down to 50 degrees after the sun goes down &mdash; doing big shifts every single day.</p>
+                    </div>
+                    <div class="uv-card">
+                        <h3>Material Engineering</h3>
+                        <p>Our engineers work with material suppliers to identify the right options. We can say, all right, you&rsquo;ve got it in ABS, but maybe you should look at ASA because it&rsquo;s inherently better UV with a stronger UV package. We can also look at materials that are UL certified for outdoor plastics, ensuring they won&rsquo;t degrade over the life of the vehicle. Every recommendation balances UV resistance, impact performance, weight, and cost.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- ==================== FAQ ==================== -->
     <section class="faq">
         <div class="container">
@@ -1164,18 +1402,17 @@
             </div>
             <div class="faq-list">
 
-                <!-- First FAQ open by default -->
                 <div class="faq-item active">
                     <button class="faq-question" aria-expanded="true">What types of specialty vehicles does AdvancTEK manufacture plastic components for?</button>
                     <div class="faq-answer">
-                        <div class="faq-answer-inner">AdvancTEK manufactures plastic molded products for low speed vehicles, golf carts, recreational vehicles (RVs), neighborhood electric vehicles (NEVs), off-highway vehicles, utility carts, enclosed trailers, campus transport vehicles, and custom specialty builds. Our four manufacturing processes cover parts from small precision brackets to full body panels.</div>
+                        <div class="faq-answer-inner">AdvancTEK manufactures plastic molded products for low speed vehicles, golf carts, recreational vehicles (RVs), neighborhood electric vehicles (NEVs), off-highway vehicles, utility carts, enclosed trailers, campus transport vehicles, and custom specialty builds. There&rsquo;s really not a plastic part on a golf cart that we can&rsquo;t make. We&rsquo;ve got the ability to make all of them, and if someone&rsquo;s got a design, we&rsquo;ve got the design capability to help them figure out how to make it. Our four manufacturing processes cover parts from small precision brackets to full body panels.</div>
                     </div>
                 </div>
 
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">Which plastic manufacturing process is best for low-speed vehicle components?</button>
                     <div class="faq-answer">
-                        <div class="faq-answer-inner">The right process depends on your production volume, part size, and complexity. Injection molding is best for high-volume precision parts. Thermoforming handles large panels cost-effectively at moderate volumes. Reaction injection molding (RIM) is ideal for medium-volume structural and insulated parts. Compression molding excels at large structural components with deep-draw geometries. Our engineering team will recommend the optimal process for your application.</div>
+                        <div class="faq-answer-inner">The right process depends on your production volume, part size, and complexity. Generally, if parts are less than 5,000 per year, you can do it in thermoforming and you&rsquo;re probably better off. If you&rsquo;re doing 50,000 a year, depending on the design of the part, injection molding is probably going to pay for itself pretty quickly. Reaction injection molding is generally in the middle &mdash; ideal for medium-volume structural and insulated parts. Each process has its cost and its benefit. Our engineering team will recommend the optimal process for your application.</div>
                     </div>
                 </div>
 
@@ -1189,7 +1426,28 @@
                 <div class="faq-item">
                     <button class="faq-question" aria-expanded="false">Does AdvancTEK offer design support for new specialty vehicle programs?</button>
                     <div class="faq-answer">
-                        <div class="faq-answer-inner">Yes. Our full design and development services include conceptualization, CAE/FEA analysis, material selection, mold flow simulation, and in-house tool design. We partner with specialty vehicle OEMs from initial concept through production launch, providing DFM guidance that reduces cost and accelerates time to market.</div>
+                        <div class="faq-answer-inner">Yes. We&rsquo;ve got designers that are part of the CVG team who can go in and say, here&rsquo;s where your design started, here&rsquo;s where we think you should progress to. We can work with their engineering department and their value analysis, value engineering groups that are looking to get cost and weight out of a part. Our full design and development services include conceptualization, CAE/FEA analysis, material selection, mold flow simulation, and in-house tool design.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">What is the federal weight limit for low-speed vehicles, and how does it affect part design?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">The federal loaded max on a low speed vehicle is 3,000 pounds. That&rsquo;s not a curb weight &mdash; that is the weight with everybody sitting in it. More and more people are adding seats, putting coolers in them, those kind of things. If you&rsquo;ve got four 200-pound passengers, you&rsquo;ve just taken a car and could put it over the limit. That&rsquo;s why weight reduction in every plastic component matters &mdash; whether it&rsquo;s using structural foam, materials with lower specific gravities, or engineering thinner walls with sequential valve gating, every design decision considers the 3,000-pound constraint.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">How does AdvancTEK handle UV and weather durability for outdoor vehicle parts?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Parts that are directly in the sun &mdash; a canopy that&rsquo;s going to eat that Florida sun every day &mdash; need a much stronger UV package. Things that are shaded can get away with a little less. It&rsquo;s also different with light colors versus dark. Cold weather impact is also a factor &mdash; you have to be able to make sure that a part can still take a bump when it&rsquo;s zero degrees without cracking. Some plastics crack when it&rsquo;s cold, and some don&rsquo;t. Our engineers work with material suppliers to match the right UV, impact, and thermal performance to each part&rsquo;s specific location and exposure.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">What advantage does a custom molder offer over a parts distributor?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">With a distributor, you&rsquo;re just going to have the same part that everybody else has got. Anybody who wants to differentiate their product, a custom molder can help you do that. We offer everything from upfront design support to building the tooling, qualifying the parts, and validating production processes to make sure you&rsquo;re getting a part that meets your specifications every time we ship it. If somebody&rsquo;s got a cracking problem, we can go back and find out what lot of parts that was, whether it was a material problem, a process problem, or a field issue. You can do problem solving so much more effectively with a custom molder than being strapped to a catalog.</div>
                     </div>
                 </div>
 
@@ -1260,14 +1518,10 @@
             btn.addEventListener('click', function() {
                 var item = this.parentElement;
                 var isActive = item.classList.contains('active');
-
-                // Close all
                 document.querySelectorAll('.faq-item').forEach(function(el) {
                     el.classList.remove('active');
                     el.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
                 });
-
-                // Open clicked if it wasn't active
                 if (!isActive) {
                     item.classList.add('active');
                     this.setAttribute('aria-expanded', 'true');
